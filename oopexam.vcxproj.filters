@@ -15,7 +15,7 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="oopexam.cpp">
+    <ClCompile Include="oopexamHayko.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>

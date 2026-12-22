@@ -3,8 +3,8 @@
   "WorkspaceRootPath": "D:\\Al ev c projects\\oopexam\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{4FC8B92D-F0D9-40BB-8B8B-3CFEF814200F}|oopexam.vcxproj|D:\\Al ev c projects\\oopexam\\oopexam.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{4FC8B92D-F0D9-40BB-8B8B-3CFEF814200F}|oopexam.vcxproj|solutionrelative:oopexam.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{4FC8B92D-F0D9-40BB-8B8B-3CFEF814200F}|oopexam.vcxproj|D:\\Al ev c projects\\oopexam\\oopexamHayko.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4FC8B92D-F0D9-40BB-8B8B-3CFEF814200F}|oopexam.vcxproj|solutionrelative:oopexamHayko.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
@@ -19,15 +19,20 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "oopexam.cpp",
-              "DocumentMoniker": "D:\\Al ev c projects\\oopexam\\oopexam.cpp",
-              "RelativeDocumentMoniker": "oopexam.cpp",
-              "ToolTip": "D:\\Al ev c projects\\oopexam\\oopexam.cpp",
-              "RelativeToolTip": "oopexam.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAaAAAAAAAAAA==",
+              "Title": "oopexamHayko.cpp",
+              "DocumentMoniker": "D:\\Al ev c projects\\oopexam\\oopexamHayko.cpp",
+              "RelativeDocumentMoniker": "oopexamHayko.cpp",
+              "ToolTip": "D:\\Al ev c projects\\oopexam\\oopexamHayko.cpp",
+              "RelativeToolTip": "oopexamHayko.cpp",
+              "ViewState": "AgIAAGUDAAAAAAAAAAAiwH0DAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-12-22T16:50:32.917Z",
-              "EditorCaption": ""
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
             }
           ]
         }

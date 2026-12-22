@@ -3,7 +3,7 @@
     "revision": 0,
     "rules": [
         {
-            "primary-output": "oopexam\\x64\\Debug\\oopexamHayko.obj",
+            "primary-output": "oopexam\\x64\\Debug\\oopexamHayko.cpp.obj.dt.obj",
             "outputs": [
                 "oopexam\\x64\\Debug\\oopexamHayko.cpp.obj.dt.module.json",
                 "oopexam\\x64\\Debug\\oopexamHayko.cpp.obj.dt.d.json"

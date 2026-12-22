@@ -3,7 +3,7 @@
     "revision": 0,
     "rules": [
         {
-            "primary-output": "oopexam\\x64\\Debug\\oopexam.obj",
+            "primary-output": "oopexam\\x64\\Debug\\oopexam.cpp.obj.dt.obj",
             "outputs": [
                 "oopexam\\x64\\Debug\\oopexam.cpp.obj.dt.module.json",
                 "oopexam\\x64\\Debug\\oopexam.cpp.obj.dt.d.json"
