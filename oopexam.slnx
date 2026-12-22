@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="oopexam.vcxproj" />
+  <Project Path="oopexam.vcxproj" Id="4fc8b92d-f0d9-40bb-8b8b-3cfef814200f" />
 </Solution>
